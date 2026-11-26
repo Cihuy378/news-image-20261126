@@ -1,0 +1,1 @@
+{"description":"One image summing up Thursday 26 November 2026 world news, built for a make.fun bounty.","name":"news-image-20261126","private":true,"scripts":{"compose":"python3 compose.py","start":"node main.ts"},"type":"module","version":"1.0.0"}
